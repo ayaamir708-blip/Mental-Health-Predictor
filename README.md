@@ -53,7 +53,7 @@ The SVM is the model saved in `models/` and used by the prediction interface.
 You need Python 3.10 or newer.
 
 ```bash
-git clone https://github.com/Mohamed-233/Mental-Health-Predictor.git
+git clone https://github.com/nouranelfeky33-a11y/Mental-Health-Predictor.git
 cd Mental-Health-Predictor
 pip install -r requirements.txt
 jupyter notebook notebook/mental_health_predictor.ipynb
@@ -78,8 +78,8 @@ Mental-Health-Predictor/
 - Explain predictions with SHAP
 - A Streamlit web app so it runs without Jupyter
 
-## Author
+## Contact
 
-**Mohamed Ahmed Fawzy**, Computer Science student: [GitHub](https://github.com/Mohamed-233) · [LinkedIn](https://www.linkedin.com/in/mohamed-ahmed-540631438/)
+**Nouran Ayman**, Computer Science student: [GitHub](https://github.com/nouranelfeky33-a11y) · [LinkedIn](https://www.linkedin.com/in/nouran-ayman-83444038b/)
 
 Released under the [MIT License](LICENSE).
